@@ -21,22 +21,23 @@ FluEgg > Load river input File > **Model Evaluation**
 You should get a hydrograph with HEC-RAS outputs
 
 ## Formatting Observed data
-The Observed data must be in an ASCII file as follows:
+The Observed data must be in a tab-delimited (->) ASCII file as follows:
 > A	->   ->	MARBLEHEAD  
 > B	->   -> 29HRS  
 > C	->   -> STAGE  
 > E  
 > F	->   ->	NOAA  
 > Units	->   ->	meters  
-> Type	->   ->	INST-VAL
-> 1 ->	04Jun2015 ->  0000	174.333  
-
->2 ->	04Jun2015 ->  0006	174.325</p>
->3 ->	04Jun2015 ->  0012	174.328</p>
->4 ->	04Jun2015 ->  0018	174.336</p>
->5 ->	04Jun2015 ->  0024	174.331</p>
+> Type	->   ->	INST-VAL  
+>1 ->	04Jun2015 ->  0000	174.333  
+>2 ->	04Jun2015 ->  0006	174.325  
+>3 ->	04Jun2015 ->  0012	174.328  
+>4 ->	04Jun2015 ->  0018	174.336  
+>5 ->	04Jun2015 ->  0024	174.331  
 >...
 
+An easy way to obtain a formatted file is exporting a _DSS_ file using the _Tabulate in MS Excel_ in HEC-DSSVue 2.0.1.
+This will automatically format the file for you. In MS Excel, save the file as Tab-delimited.
 
 
 # References
