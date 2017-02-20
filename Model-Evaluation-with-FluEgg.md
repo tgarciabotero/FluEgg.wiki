@@ -23,18 +23,13 @@ You should get a hydrograph with HEC-RAS outputs
 ## Formatting Observed data
 The Observed data must be in an ASCII file as follows:
 > A	->   ->	MARBLEHEAD  
-> B	->   -> 29HRS </p>
-> C	->   -> STAGE </p>
-
-> E		</p>
-
-> F	->   ->	NOAA </p>
-
-> Units	->   ->	meters</p>
-
-> Type	->   ->	INST-VAL</p>
-
-> 1 ->	04Jun2015 ->  0000	174.333</p>
+> B	->   -> 29HRS  
+> C	->   -> STAGE  
+> E  
+> F	->   ->	NOAA  
+> Units	->   ->	meters  
+> Type	->   ->	INST-VAL
+> 1 ->	04Jun2015 ->  0000	174.333  
 
 >2 ->	04Jun2015 ->  0006	174.325</p>
 >3 ->	04Jun2015 ->  0012	174.328</p>
