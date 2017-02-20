@@ -1,5 +1,3 @@
-Welcome to the FluEgg_USGS wiki!
-
 From Moriasi et al. (2007):
 
 > Model evaluation refers to the applicable steps of sensitivity analysis, calibration, validation, uncertainty analysis, and application.
