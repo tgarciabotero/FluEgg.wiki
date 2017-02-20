@@ -22,7 +22,7 @@ You should get a hydrograph with HEC-RAS outputs
 
 ## Formatting Observed data
 The Observed data must be in an ASCII file as follows:
-> A	->   ->	MARBLEHEAD
+> A	->   ->	MARBLEHEAD  
 > B	->   -> 29HRS </p>
 > C	->   -> STAGE </p>
 
