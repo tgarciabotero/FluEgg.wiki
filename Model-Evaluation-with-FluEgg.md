@@ -39,6 +39,8 @@ The Observed data must be in a tab-delimited (->) ASCII file as follows:
 An easy way to obtain a formatted file is exporting a _DSS_ file using the _Tabulate in MS Excel_ in HEC-DSSVue 2.0.1.
 This will automatically format the file for you. In MS Excel, save the file as Tab-delimited.
 
+# An Example
+[ADD URL TO EXAMPLE SCREENSHOT FROM FLUEG]
 
 # References
 Moriasi, D. N., Arnold, J. G., Van Liew, M. W., Binger, R. L., Harmel, R. D., & Veith, T. L. (2007). Model evaluation guidelines for systematic quantification of accuracy in watershed simulations. Transactions of the ASABE, 50(3), 885–900. http://doi.org/10.13031/2013.23153
