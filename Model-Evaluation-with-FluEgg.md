@@ -2,8 +2,7 @@ From Moriasi et al. (2007):
 
 > Model evaluation refers to the applicable steps of sensitivity analysis, calibration, validation, uncertainty analysis, and application.
 
-> We recommend that both graphical techniques
-and quantitative statistics be used in model evaluation.
+> We recommend that both graphical techniques and quantitative statistics be used in model evaluation.
 
 # Graphical Method: Hydrographs comparison
 
@@ -39,8 +38,14 @@ The Observed data must be in a tab-delimited (->) ASCII file as follows:
 An easy way to obtain a formatted file is exporting a _DSS_ file using the _Tabulate in MS Excel_ in HEC-DSSVue 2.0.1.
 This will automatically format the file for you. In MS Excel, save the file as Tab-delimited.
 
-# An Example
+## An Example
 [ADD URL TO EXAMPLE SCREENSHOT FROM FLUEG]
+
+# Quantitative statistics
+## Percent Bias (PBIAS)
+PBIAS is a measured of the average tendency of the model to under-, or over- estimate the observations. It is defined as the percent ratio of the cumulative absolute error to the sum of the observations.
+
+A value of PBIAS = 0.0, indicates an overall perfect match of the simulated data with the observations. Low-magnitude PBIAS are indicative of accurate model estimates (Moriasi et al., 2007).
 
 # References
 Moriasi, D. N., Arnold, J. G., Van Liew, M. W., Binger, R. L., Harmel, R. D., & Veith, T. L. (2007). Model evaluation guidelines for systematic quantification of accuracy in watershed simulations. Transactions of the ASABE, 50(3), 885–900. http://doi.org/10.13031/2013.23153
