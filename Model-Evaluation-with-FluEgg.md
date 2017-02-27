@@ -52,7 +52,7 @@ PBIAS is a measured of the average tendency of the model to under-, or over- est
 A value of PBIAS = 0.0, indicates an overall perfect match of the simulated data with the observations. Low-magnitude PBIAS are indicative of accurate model estimates (Moriasi et al., 2007). Negative values indicate an overall overestimation by the model, while positive values reflect an underestimation on the simulation results.
 
 ## Nash-Sutcliffe Efficiency (NSE)
-NSE is the ratio of the error variance to the observations variance. Perfect match between simulated and observed data results in NSE = 1 (maximum). Values between 0 and  1 are acceptable. Negative values correspond to unacceptable model-performance, since the mean of the observed values is a better predictor than the model.
+NSE is the ratio of the error variance to the observations variance. Perfect match between simulated and observed data results in NSE = 1 (maximum). Values between 0 and  1 are acceptable. Negative values correspond to unacceptable model-performance, since the mean of the observed values is a better predictor than the model (Moriasi et al., 2007).
 
 The NSE is computed as follows
 
