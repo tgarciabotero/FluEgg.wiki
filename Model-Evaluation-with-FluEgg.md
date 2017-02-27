@@ -18,7 +18,8 @@ FluEgg > Load river input File > **Model Evaluation**
 5. Click _Plot_ button
 
 You should get a hydrograph with HEC-RAS outputs as the following
-![Stage Hydrograph](https://1drv.ms/u/s!Aru39zhFjDhDijnCjhp-MUD2t2az)
+
+![Stage Hydrograph](https://1drv.ms/i/s!Aru39zhFjDhDijrYeW1HBrJHCU6b)
 
 ## Formatting Observed data
 The Observed data must be in a tab-delimited (->) ASCII file as follows:
