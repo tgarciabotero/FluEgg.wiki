@@ -9,7 +9,7 @@ From Moriasi et al. (2007):
 Provides an initial overview of the model performance against observed data and are essential to appropriate model evaluation (Moriasi et al., 2007)
 
 ## How to Load Observed Data
-FluEgg > Load river input File > **Model Evaluation**
+FluEgg > Load river input File > **HEC-RAS Evaluation**
 1. Click _Load HEC-RAS project file..._ button and navigate to your Hec-Ras project (_\*.prj_)
 2. Click _Load Observed Data_ button and navigate to your tab-delimited file containing observed data
 3. Select the variable of interest: _Flow_ or _Water Depth_
