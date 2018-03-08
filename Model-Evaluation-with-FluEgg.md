@@ -1,3 +1,22 @@
+<style TYPE="text/css">
+code.has-jax {font: inherit; font-size: 100%; background: inherit; border: inherit;}
+</style>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+    tex2jax: {
+        inlineMath: [['$','$'], ['\\(','\\)']],
+        skipTags: ['script', 'noscript', 'style', 'textarea', 'pre'] // removed 'code' entry
+    }
+});
+MathJax.Hub.Queue(function() {
+    var all = MathJax.Hub.getAllJax(), i;
+    for(i = 0; i < all.length; i += 1) {
+        all[i].SourceElement().parentNode.className += ' has-jax';
+    }
+});
+</script>
+<script type="text/javascript" src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
+
 From Moriasi et al. (2007):
 
 > Model evaluation refers to the applicable steps of sensitivity analysis, calibration, validation, uncertainty analysis, and application.
@@ -47,7 +66,7 @@ The figure below is an example of a hydrograph of HEC-RAS results and observed d
 ## Percent Bias (PBIAS)
 PBIAS is a measured of the average tendency of the model to under-, or over- estimate the observations. It is defined as the percent ratio of the cumulative absolute error to the sum of the observations.
 
-> PBIAS = \left(\frac{\sum_{i=1}^{n} (Y_i^{obs} - Y_i^{sim})*(100)} {\sum_{i=1}^n(Y_i^{obs}} \rigth)
+> $$PBIAS = \left(\frac{\sum_{i=1}^{n} (Y_i^{obs} - Y_i^{sim})*(100)} {\sum_{i=1}^n(Y_i^{obs}} \rigth)$$
 
 A value of PBIAS = 0.0, indicates an overall perfect match of the simulated data with the observations. Low-magnitude PBIAS are indicative of accurate model estimates (Moriasi et al., 2007). Negative values indicate an overall overestimation by the model, while positive values reflect an underestimation on the simulation results.
 
